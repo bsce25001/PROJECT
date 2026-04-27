@@ -1,0 +1,12 @@
+[
+    {
+        "amount": 5605.0,
+        "customer": {
+            "id": 1,
+            "name": "HUSNAIN"
+        },
+        "orderID": 1,
+        "paymentMethod": "Credit Card",
+        "status": "PLACED"
+    }
+]

@@ -1,0 +1,64 @@
+{
+    "members": [
+        {
+            "currentDate": "2026-02-12",
+            "email": "husnain@gmail.com",
+            "id": 1,
+            "license": {
+                "category": "LIFETIME",
+                "expiryDate": "2029-12-02",
+                "isActive": true,
+                "issueDate": "2026-12-02",
+                "licenseId": "12345"
+            },
+            "password": "123",
+            "productIds": [
+                "BREAD"
+            ],
+            "role": "Vendor",
+            "storeName": "SUPER STORE",
+            "username": "HUSNAIN"
+        },
+        {
+            "address": "",
+            "budget": 20000.0,
+            "currentDate": "2026-06-26",
+            "email": "ali@gmail.com",
+            "id": 2,
+            "loyalty": "Bronze",
+            "password": "1234",
+            "role": "Customer",
+            "username": "ALI"
+        },
+        {
+            "address": "",
+            "budget": 2000.0,
+            "currentDate": "2026-02-26",
+            "email": "uzair@gmail.com",
+            "id": 1,
+            "loyalty": "Bronze",
+            "password": "12345",
+            "role": "Customer",
+            "username": "UZAIR"
+        },
+        {
+            "currentDate": "2026-02-12",
+            "email": "husnain@123",
+            "id": 2,
+            "password": "123456",
+            "role": "Admin",
+            "username": "UZAIR"
+        },
+        {
+            "address": "",
+            "budget": 20000.0,
+            "currentDate": "2026-02-12",
+            "email": "husnain@gmail.com",
+            "id": 1,
+            "loyalty": "Bronze",
+            "password": "1234",
+            "role": "Customer",
+            "username": "HUSNAIN"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+[
+    {
+        "license": {
+            "category": "LIFETIME",
+            "expiryDate": "2029-12-02",
+            "isActive": true,
+            "issueDate": "2026-12-02",
+            "licenseId": "12345"
+        },
+        "products": [
+            "BREAD"
+        ],
+        "storeName": "SUPER STORE",
+        "username": "HUSNAIN",
+        "vendorId": 1
+    }
+]

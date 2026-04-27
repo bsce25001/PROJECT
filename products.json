@@ -1,0 +1,10 @@
+[
+    {
+        "Baked Time": "BUN",
+        "Gluten Free": true,
+        "Name": "BREAD",
+        "Price": 50.0,
+        "Stock": 20,
+        "category": "Bakery"
+    }
+]
